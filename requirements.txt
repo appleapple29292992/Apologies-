@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+httpx[http2]
+aiohttp
+cloudscraper
+pysocks
